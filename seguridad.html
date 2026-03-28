@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curso de redes| seguridad en redes</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+
+          <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"></button>
+              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="img/portada1.jpg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Seguridad de Redes</h5>
+                  <p>Protección de la información y sistemas</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/portada2.jpg" class="d-block w-100" alt="..." />
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Protección de Datos</h5>
+                  <p>Evita accesos no autorizados</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/portada3.jpg" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img src="img/portada4.jpg" class="d-block w-100" alt="..." />
+              </div>
+              <div class="carousel-item">
+                <img src="img/portada5.jpg" class="d-block w-100" alt="..." />
+              </div>
+               <div class="carousel-item">
+                <img src="img/portada6.jpg" class="d-block w-100" alt="..." />
+              </div>
+            </div>
+          </div>
+
+          <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="index.html">C-Redes</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link dropdown-toggle" href="index.html">Inicio</a>
+                  </li>
+
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                      Temario
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="introduccion.html">Introduccion a las redes</a></li>
+                      <li><a class="dropdown-item" href="Protocolo.html">Protocolos de comunicacion</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item active" href="#">Seguridad en redes</a></li>
+                      <li><a class="dropdown-item" href="redesinalambricas.html">Redes inalambricas</a></li>
+                      <li><a class="dropdown-item" href="practicasylaboratorios.html">Practicas y laboratorios</a></li>
+                    </ul>
+                  </li>
+
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                      Recursos
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#">Presentaciones</a></li>
+                      <li><a class="dropdown-item" href="#">Guias de estudio</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item" href="#">Enlaces utiles</a></li>
+                      <li><a class="dropdown-item" href="#">Herramientas de redes</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+
+      </header>
+
+      <main class="row mt-3">
+        <aside class="col-lg-4 d-none d-lg-block">
+          <div class="list-group">
+            <a href="#quees" class="list-group-item list-group-item-action active">¿Qué es la seguridad de redes?</a>
+            <a href="#comofunciona" class="list-group-item list-group-item-action">¿Cómo funciona?</a>
+            <a href="#tiposderedes" class="list-group-item list-group-item-action">Tipos</a>
+            <a href="#funcionesdered" class="list-group-item list-group-item-action">Funciones</a>
+            <a href="#protocolo" class="list-group-item list-group-item-action">Amenazas</a>
+            <a href="#capasmodeloOSI" class="list-group-item list-group-item-action">Modelo OSI</a>
+            <a href="#protocolodered" class="list-group-item list-group-item-action">Herramientas</a>
+            <a href="#protocolointernet" class="list-group-item list-group-item-action">Protocolos</a>
+            <a href="#protocolosenrutadores" class="list-group-item list-group-item-action">Routers</a>
+            <a href="#protocolociberataques" class="list-group-item list-group-item-action">Ciberataques</a>
+          </div>
+        </aside>
+
+        <section class="col-12 col-lg-8">
+          <article>
+
+            <div id="quees">
+              <h1>¿Qué es la seguridad de redes?</h1>
+              <img src="img/redes.jpg" class="img-fluid mb-3" alt="Seguridad de redes">
+              <p>La seguridad de redes es el conjunto de medidas y políticas destinadas a proteger la información, los sistemas y los dispositivos conectados a una red. Su objetivo es prevenir accesos no autorizados, ataques cibernéticos y pérdida de datos, asegurando la disponibilidad, confidencialidad e integridad de la información.</p>
+            </div>
+
+            <hr>
+
+            <div id="comofunciona">
+              <h1>¿Cómo funciona?</h1>
+              <p>Funciona mediante la implementación de múltiples capas de defensa, incluyendo:</p>
+              <ul>
+                <li>Control de acceso: usuarios y dispositivos autorizados.</li>
+                <li>Firewalls: bloquean tráfico malicioso y no autorizado.</li>
+                <li>Antivirus y antimalware: detección y eliminación de software dañino.</li>
+                <li>Cifrado: protege la información durante la transmisión.</li>
+                <li>Monitoreo y auditorías: análisis de tráfico y actividades sospechosas.</li>
+              </ul>
+            </div>
+
+            <hr>
+
+            <div id="tiposderedes">
+              <h1>Tipos de seguridad</h1>
+              <ul>
+                <li>Seguridad física: protección de equipos y centros de datos.</li>
+                <li>Seguridad de red: firewalls, IDS/IPS y segmentación de red.</li>
+                <li>Seguridad en la nube: cifrado y control de acceso en servicios cloud.</li>
+                <li>Seguridad inalámbrica: cifrado de Wi-Fi y autenticación segura.</li>
+                <li>Seguridad de aplicaciones: validación de datos, actualizaciones y parches.</li>
+              </ul>
+            </div>
+
+            <hr>
+
+            <div id="funcionesdered">
+              <h1>Funciones</h1>
+              <ul>
+                <li>Proteger la integridad y confidencialidad de los datos.</li>
+                <li>Garantizar disponibilidad y continuidad de los servicios de red.</li>
+                <li>Controlar el acceso a recursos y dispositivos.</li>
+                <li>Detectar y prevenir intrusiones o ataques.</li>
+              </ul>
+            </div>
+
+            <hr>
+
+            <div id="protocolo">
+              <h1>Amenazas</h1>
+              <ul>
+                <li>Malware: virus, troyanos y ransomware.</li>
+                <li>Phishing: robo de información mediante engaños.</li>
+                <li>Denegación de servicio (DDoS): saturación de servidores.</li>
+                <li>Accesos no autorizados: intrusiones internas o externas.</li>
+              </ul>
+            </div>
+
+            <hr>
+
+            <div id="capasmodeloOSI">
+              <h1>Modelo OSI y seguridad</h1>
+              <ul>
+                <li>Capa física: control de acceso a cables y equipos.</li>
+                <li>Capa de enlace: protocolos seguros y detección de errores.</li>
+                <li>Capa de red: cifrado de IP y filtrado de paquetes.</li>
+                <li>Capa de transporte: TLS/SSL para proteger la transmisión de datos.</li>
+                <li>Capas superiores: autenticación y seguridad de aplicaciones.</li>
+              </ul>
+            </div>
+
+            <hr>
+
+            <div id="protocolodered">
+              <h1>Herramientas de seguridad</h1>
+              <ul>
+                <li>Firewalls: hardware o software que filtra tráfico no autorizado.</li>
+                <li>IDS/IPS: sistemas de detección y prevención de intrusiones.</li>
+                <li>VPN: redes privadas virtuales para cifrar comunicación.</li>
+                <li>Antivirus y antimalware: protegen contra software malicioso.</li>
+                <li>Herramientas de monitoreo: Wireshark, Nagios, etc.</li>
+              </ul>
+            </div>
+
+            <hr>
+
+            <div id="protocolointernet">
+              <h1>Protocolos de seguridad</h1>
+              <ul>
+                <li>HTTPS: asegura la comunicación web mediante cifrado TLS/SSL.</li>
+                <li>IPSec: protege la transmisión de datos en redes IP.</li>
+                <li>SSH: acceso seguro a servidores.</li>
+                <li>SNMPv3: gestión de red segura.</li>
+              </ul>
+            </div>
+
+            <hr>
+
+            <div id="protocolosenrutadores">
+              <h1>Seguridad en routers</h1>
+              <ul>
+                <li>Contraseñas seguras y autenticación de administrador.</li>
+                <li>Actualizaciones periódicas de firmware.</li>
+                <li>Segmentación de red y control de acceso.</li>
+                <li>Uso de VPN para conexiones remotas.</li>
+              </ul>
+            </div>
+
+            <hr>
+
+            <div id="protocolociberataques">
+              <h1>Ciberataques</h1>
+              <ul>
+                <li>Inyección SQL: atacar bases de datos mediante consultas maliciosas.</li>
+                <li>Ransomware: cifrado de archivos para pedir rescate.</li>
+                <li>Phishing: obtención de credenciales por engaño.</li>
+                <li>DDoS: saturación de servidores para interrumpir servicios.</li>
+              </ul>
+            </div>
+
+          </article>
+        </section>
+      </main>
+
+      <footer>
+        <div class="be-drk text-bg-dark mt-3 pt-3 pb-3">
+          <p class="text-center">diseñador web Rocio Abigail Mejia Flores</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
